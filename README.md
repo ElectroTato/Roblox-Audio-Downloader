@@ -1,2 +1,2 @@
-# Roblox-Audio-Downloader
-Simple CLI Audio Downloader for ROBLOX made in C!
+# Rust WM
+Simple window manager made in Rust, there is no guarantee that i'll finish this.
